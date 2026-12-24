@@ -1,0 +1,110 @@
+{
+ "firma": "Greenbox Landschaftsarchitekten",
+ "firma_genitiv": "von GREENBOX",
+ "stelle": "Projektleitung Landschaftsarchitektur (m/w/d)",
+ "ort": "Osnabrück",
+ "plz": "49074",
+ "branche": null,
+ "arbeitsbereich": "Landschaftsarchitektur",
+ "stelle_id": 1589,
+ "farbe_primary": "#2E3133",
+ "farbe_secondary": "#5E7D5B",
+ "region_badge": "Osnabrück & Umgebung",
+ "benefit_top": "Unbefristet & flexible Arbeitszeiten",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Flexible Arbeitszeiten",
+  "Betriebliche Altersvorsorge",
+  "Jobrad-Leasing & Jobticket",
+  "Urban Sports Mitgliedschaft, Gesundheitsangebote & Gesundheitsbudget",
+  "Firmenhandy",
+  "Interne Karrierechancen & flache Hierarchien",
+  "Freundliches Arbeitsklima & Mitarbeiter-Events (z. B. Teambuilding-Aktivitäten)"
+ ],
+ "aufgaben": [
+  "Du leitest anspruchsvolle Freiraumprojekte eigenverantwortlich, mit Schwerpunkt in den Leistungsphasen 1–5, und bearbeitest deine Projekte aktiv",
+  "Du steuerst Qualität, Termine und Wirtschaftlichkeit",
+  "Du bist zentrale Ansprechperson für Bauherrschaften und Planungspartner, koordinierst je nach Projektgröße ein kleines Projektteam und leitest Kolleginnen und Kollegen fachlich an",
+  "Du begleitest die Umsetzung in enger Zusammenarbeit mit Ausschreibung und Bauleitung und übernimmst bei entsprechender Erfahrung weitere Leistungsphasen"
+ ],
+ "anforderung": "Du hast Landschaftsarchitektur studiert und mindestens 4 Jahre Berufserfahrung mit eigenverantwortlicher Projektleitung. Du beherrschst die Leistungsphasen 1–5 sicher, steuerst Projekte eigenständig, triffst Entscheidungen und leitest 1–2 Personen im Projekt fachlich an. Dazu bringst du ein sicheres Auftreten gegenüber Auftraggebern und ausführenden Firmen, eine strukturierte, wirtschaftliche und lösungsorientierte Arbeitsweise, Teamgeist, sehr gute Deutschkenntnisse und den Führerschein Klasse B mit.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landschaftsarchitektur",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "Studium + 4 Jahre Erfahrung mit Projektleitung",
+     "icon": "🏅"
+    },
+    {
+     "label": "Studium + Berufserfahrung, noch ohne Projektleitung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Studium, noch wenig Berufserfahrung",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Studium in anderem Fach",
+     "icon": "🎓"
+    },
+    {
+     "label": "Ausbildung / Techniker",
+     "icon": "📐"
+    },
+    {
+     "label": "Mehrjährige Praxis ohne Studium",
+     "icon": "💪"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "120+",
+    "label": "Mitarbeitende"
+   },
+   {
+    "zahl": "5",
+    "label": "Standorte"
+   }
+  ],
+  "text": "GREENBOX gehört zu den führenden inhabergeführten Landschaftsarchitekturbüros Deutschlands. Das Team plant und realisiert Schulcampus, Sportanlagen, Stadtplätze, Parks und Infrastrukturprojekte, mit hohem gestalterischem Anspruch, technischer Kompetenz und echter Leidenschaft für gute Landschaftsarchitektur."
+ },
+ "kunde_tab": "164 Greenbox Landschaftsarchitekten",
+ "quelle": "https://greenbox.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-team.jpg",
+ "bilder": [
+  "img/portal/lp-01-baustellenbegehung.jpg",
+  "img/portal/lp-02-team-hof.jpg",
+  "img/portal/lp-03-bergtour.jpg",
+  "img/portal/lp-04-lagerfeuer.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Osnabrück (49074)"
+ },
+ "meta_geo": [
+  "Rolandsmauer 15, 49074 Osnabrück"
+ ]
+}
